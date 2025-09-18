@@ -1,4 +1,5 @@
 from string_module import StringModule
+from generator_module import EvenOddGenerator
 
 if __name__ == "__main__":
 	try:
@@ -19,3 +20,7 @@ if __name__ == "__main__":
 
 	except TypeError as e:
 		print(f"Помилка: {e}")
+		
+	gen = EvenOddGenerator()
+	for _ in range(10):
+		print(next(gen))
